@@ -6,5 +6,5 @@ def is_even(num: int) -> bool:
 num_int = int(input("Give me some number:"))
 print(is_even(num_int))
 
-pint("HI")
+print("HI")
 
