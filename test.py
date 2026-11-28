@@ -8,3 +8,5 @@ print(is_even(num_int))
 
 print("HI")
 
+def add(a: int, b: int):
+    return a+b
